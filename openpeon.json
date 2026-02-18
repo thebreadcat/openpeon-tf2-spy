@@ -1,0 +1,68 @@
+{
+    "cesp_version": "1.0",
+    "name": "tf2-spy-pack",
+    "display_name": "TF2 Spy Pack",
+    "version": "1.0.0",
+    "description": "A frenchy sort of backstabber inside your Agent",
+    "author": {
+      "name": "Breadcat",
+      "github": "https://github.com/thebreadcat"
+    },
+    "license": "CC-BY-NC-4.0",
+    "language": "en",
+  "categories": {
+    "session.start": {
+      "sounds": [
+        { "file": "sounds/gentlemen.mp3", "label": "Gentlemen" },
+        { "file": "sounds/let-us-move.mp3", "label": "Let us move" },
+        { "file": "sounds/of-course.mp3", "label": "Of course" },
+        { "file": "sounds/ohohohoh.mp3", "label": "Ohohohoh" },
+        { "file": "sounds/pardon-me.mp3", "label": "Pardon me" },
+        { "file": "sounds/peekaboo.mp3", "label": "Peekaboo" },
+        { "file": "sounds/proceed.mp3", "label": "Proceed" },
+        { "file": "sounds/whistle.mp3", "label": "Whistle" },
+        { "file": "sounds/well-the-moment-has-passed-back-to-work.mp3", "label": "Back to work" }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        { "file": "sounds/but-of-course.mp3", "label": "But of course" },
+        { "file": "sounds/cheers.mp3", "label": "Cheers" },
+        { "file": "sounds/cheers-doctor.mp3", "label": "Cheers, doctor" },
+        { "file": "sounds/cheers-engineers.mp3", "label": "Cheers, engineers" },
+        { "file": "sounds/excellent.mp3", "label": "Excellent" },
+        { "file": "sounds/i-appreciate-your-help.mp3", "label": "I appreciate your help" },
+        { "file": "sounds/i-did-all-i-could.mp3", "label": "I did all I could" },
+        { "file": "sounds/magnificent.mp3", "label": "Magnificent" },
+        { "file": "sounds/many-thanks.mp3", "label": "Many thanks" },
+        { "file": "sounds/mission-accomplished.mp3", "label": "Mission accomplished" },
+        { "file": "sounds/my-appreciation-amigo.mp3", "label": "My appreciation, amigo" },
+        { "file": "sounds/well-done-us.mp3", "label": "Well done, us" }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        { "file": "sounds/apologies.mp3", "label": "Apologies" },
+        { "file": "sounds/did-i-throw-a-wrench-into-your-plans.mp3", "label": "Did I throw a wrench into your plans?" },
+        { "file": "sounds/i-do-believe-i-m-on-fire.mp3", "label": "I do believe I'm on fire" },
+        { "file": "sounds/oh-dear-i-ve-made-quite-a-mess.mp3", "label": "I've made quite a mess" },
+        { "file": "sounds/surprise.mp3", "label": "Surprise" },
+        { "file": "sounds/fire-fire-fire.mp3", "label": "Fire! Fire! Fire!" },
+        { "file": "sounds/why-don-t-we-just-give-up-partner.mp3", "label": "Why don't we just give up, partner?" }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        { "file": "sounds/after-you.mp3", "label": "After you" },
+        { "file": "sounds/come-on-i-don-t-have-all-day.mp3", "label": "I don't have all day" },
+        { "file": "sounds/did-you-forget-about-me.mp3", "label": "Did you forget about me?" },
+        { "file": "sounds/help-me-capture-the-point.mp3", "label": "Help me capture the point" },
+        { "file": "sounds/hum.mp3", "label": "Hum" },
+        { "file": "sounds/i-m-waiting.mp3", "label": "I'm waiting" },
+        { "file": "sounds/incoming.mp3", "label": "Incoming" },
+        { "file": "sounds/incoming (1).mp3", "label": "Incoming (alt)" },
+        { "file": "sounds/i-require-assistance.mp3", "label": "I require assistance" }
+      ]
+    }
+  }
+  }
